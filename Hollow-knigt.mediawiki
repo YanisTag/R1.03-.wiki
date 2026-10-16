@@ -1,4 +1,6 @@
-Hollow knight
+
+<img width="500" height="198" alt="image" src="https://github.com/user-attachments/assets/1168d345-5ee1-4f8f-b79e-81465926fd66" />
+
 
 Hollow knight est un jeu indépendant créé, développé et édité par la boîte team cherry. L'origine de Hollow knight est issue d'un concours (gamejam) en 2013 fait par deux geeks australiens Ari Gibson et William Pellen avec comme nom d'origine Hungry knight.
 
@@ -9,3 +11,4 @@ L'intrigue du jeu suit un insecte chevalier qui parcours le monde d'Hallownest, 
 Hollow knight est considéré par beaucoup comme un des meilleurs, si ce n'est le meilleur jeu indépendant, on peut prendre les critiques et avis des utilisateurs qui sont pour la plupart très positives. Le jeu est un énorme succès, on peut en constater son nombre de ventes et les notes sur différents médias et presses spécifiques aux jeux-vidéos qui tournent en moyenne autour de 8/10 ou 9/10.
 
 Le jeu a été tellement bien accueillis que les fans ont réclamé une suite, qui a vu le jour 8 ans plus tard en 2025.
+
