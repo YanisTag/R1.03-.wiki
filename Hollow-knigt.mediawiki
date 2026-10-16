@@ -1,5 +1,5 @@
 
-<img width="500" height="198" alt="image" src="https://github.com/user-attachments/assets/1168d345-5ee1-4f8f-b79e-81465926fd66" />
+<img width="1000" height="396" alt="image" src="https://github.com/user-attachments/assets/1168d345-5ee1-4f8f-b79e-81465926fd66" />
 
 
 Hollow knight est un jeu indépendant créé, développé et édité par la boîte team cherry. L'origine de Hollow knight est issue d'un concours (gamejam) en 2013 fait par deux geeks australiens Ari Gibson et William Pellen avec comme nom d'origine Hungry knight.
